@@ -17,6 +17,8 @@ def calcular_valor_final(valor_compra: float, cupom: str = None,
 
         if cupom_limpo == "VERAO10":
             desconto = 0.10
+        elif cupom_limpo == "FESTA20":
+            desconto = 0.20
         elif cupom_limpo == "INVERNO20":
             raise ValueError("O cupom informado esta expirado.")
         else:
