@@ -42,3 +42,10 @@ def test_cenarios_limite_e_combinados(valor, cupom, vip, esperado):
 
 def test_cupom_festa20_com_frete():
     assert calcular_valor_final(100.0, cupom="FESTA20") == 100.00
+
+
+def test_cupom_black_friday():
+    # R$ 100.00 com 30% de desconto = R$ 70.00 + R$ 20.00 frete = R$ 90.00
+    assert calcular_valor_final(100.0, cupom="BLACK30") == 90.00
+
+
